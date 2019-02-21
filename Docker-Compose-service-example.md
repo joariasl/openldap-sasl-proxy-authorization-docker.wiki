@@ -1,3 +1,5 @@
+Replacing `SOURCE_HOST`, `SOURCE_BASE`, `SOURCE_USER_DN` and `SOURCE_PASS`.
+
 ```
 version: '3.4'
 
