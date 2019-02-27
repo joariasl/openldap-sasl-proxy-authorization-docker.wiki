@@ -1,3 +1,5 @@
+Note: For v0.2.0 or less. From v0.3.0 the initial database is configured from the entrypoint.
+
 1. Execute the commands inside the running container
 ```
 docker exec -it <container> /bin/bash
