@@ -5,7 +5,7 @@ version: '3.4'
 
 services:
   ldap:
-    image: jariasl/openldap-sasl-proxy-authorization-docker:v0.3.0
+    image: jariasl/openldap-sasl-proxy-authorization-docker
     ports:
       - "389:389"
     environment:
